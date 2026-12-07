@@ -23,10 +23,8 @@ Posts are credited to "Think Harder Press". To credit a person instead, add
 ## Publish
 
 This branch (`hugo-source`) is the source. The live site is the `master`
-branch, served by GitHub Pages.
-
-> The two-folder deploy workflow below (`deploy.sh`, with the live site checked
-> out in `../thinkharderpress.com`) is not set up yet.
+branch, checked out next to this folder in `../thinkharderpress.com`, and served
+by GitHub Pages.
 
 1. In the post, change `draft: true` to `draft: false`.
 2. Commit the source:
@@ -59,6 +57,7 @@ Never edit files in `../thinkharderpress.com` by hand; the next deploy replaces 
 | `layouts/blog/` | Blog archive and post templates |
 | `assets/site.css` | All site styles (replaces the theme's stylesheet) |
 | `static/` | Files copied as-is: images, CNAME |
+| `deploy.sh` | Builds, bundles and deploys the site to `../thinkharderpress.com` |
 | `themes/hugo-bearcub/` | The theme, as a git submodule. Don't edit it |
 
 `assets/qtm.pdf` (the full book) is git-ignored and is not published.
