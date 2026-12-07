@@ -1,0 +1,16 @@
+{{- /* The three newest published blog posts. Hidden until the first post exists. */ -}}
+{{- $posts := where site.RegularPages "Section" "blog" -}}
+{{- with first 3 $posts.ByDate.Reverse }}
+<section class="wrap recent-posts" id="blog" aria-labelledby="recent-posts-title">
+  <div class="section-head">
+    <p class="kicker">From the press</p>
+    <h2 id="recent-posts-title">Latest news</h2>
+    <p class="section-links"><a href="/blog/">All posts <span aria-hidden="true">→</span></a> <a href="/blog/index.xml">RSS feed</a></p>
+  </div>
+  <ol class="post-list">
+    {{- range . }}
+    {{ partial "post-summary.html" . }}
+    {{- end }}
+  </ol>
+</section>
+{{- end }}

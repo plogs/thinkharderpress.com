@@ -1,0 +1,43 @@
+baseURL = "https://thinkharderpress.com/"
+languageCode = "en-us"
+title = "Think Harder Press"
+theme = "hugo-bearcub"
+copyright = "© 2026 Think Harder Press"
+enableRobotsTXT = true
+
+# No tag/category pages; the blog is a simple dated archive.
+disableKinds = ["taxonomy", "term"]
+
+[outputs]
+  # The site-wide feed is the blog feed at /blog/index.xml, so only
+  # blog posts ever show up in feed readers.
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[services.rss]
+  limit = 20
+
+[markup.goldmark.renderer]
+  unsafe = true # allow raw HTML inside Markdown posts
+
+[params]
+  description = "Think Harder Press is an independent publisher in Seattle, Washington. Our first title is THINK HARDER: You Might Still Be Wrong by Steve Isaacson."
+  # Bear Cub loads assets/<themeStyle>.css; assets/site.css in this project
+  # replaces the theme's stylesheet, so the theme can be updated freely.
+  themeStyle = "site"
+  generateSocialCard = false
+  images = ["assets/think-harder.jpg"]
+  title = "Think Harder Press"
+  dateFormat = "January 2, 2006"
+
+  # The book's own website, linked from the homepage.
+  bookUrl = "https://thinkharderbook.com/"
+
+  [params.author]
+    name = "Steve Isaacson"
+    # Set an address here to add a "Reply by email" link under each post.
+    email = ""
+
+# Fills the author meta tag on every page.
+[cascade]
+  author = "Think Harder Press"

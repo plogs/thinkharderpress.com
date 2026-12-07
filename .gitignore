@@ -1,2 +1,10 @@
 
 Think-Harder-Press.zip
+assets/qtm.pdf
+.resume
+
+# Hugo build output and cache
+/public/
+/resources/_gen/
+.hugo_build.lock
+/dist/

@@ -1,0 +1,11 @@
+{{- /* Bear Cub hook: extra tags added to every page's <head>. */ -}}
+<meta name="theme-color" content="#f8f7f2">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:image:alt" content="Front cover of Think Harder: You Might Still Be Wrong by Steve Isaacson">
+{{- /* Advertise the blog feed everywhere except the blog list page, where Bear Cub already does. */}}
+{{- if not (and .IsSection (eq .Section "blog")) }}
+{{ with site.GetPage "/blog" }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="Think Harder Press blog">{{ end }}{{ end }}
+{{- end }}
+{{- if .IsHome }}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Think Harder Press", "url": "https://thinkharderpress.com/", "logo": "https://thinkharderpress.com/assets/plnkxstone-sm.png", "description": "An independent publisher in Seattle, Washington.", "address": {"@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US"}, "owns": {"@type": "Book", "name": "Think Harder: You Might Still Be Wrong", "author": {"@type": "Person", "name": "Steve Isaacson"}, "url": "https://thinkharderbook.com/", "image": "https://thinkharderpress.com/assets/think-harder.jpg", "isbn": "9798982902108", "inLanguage": "en", "copyrightYear": 2026}}</script>
+{{- end }}

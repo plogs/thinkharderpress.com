@@ -1,32 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f7f2">
-<title>Think Harder Press | Independent Publisher, Seattle</title>
-<meta name="description" content="Think Harder Press is an independent publisher in Seattle, Washington. Our first title is THINK HARDER: You Might Still Be Wrong by Steve Isaacson.">
-<link rel="icon" type="image/png" href="assets/plnkxstone-sm.png">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header>
-  <div class="wrap top">
-    <a class="brand" href="./">
-      <span class="mark" aria-hidden="true">Th</span>
-      <span class="brand-name">Think Harder Press</span>
-      <img class="stone" src="assets/plnkxstone-sm.png" alt="" width="118" height="160">
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#book">The book</a>
-      <a href="#contents">Contents</a>
-      <a href="#author">Author</a>
-      <a href="#press">About the press</a>
-    </nav>
-  </div>
-</header>
-
-<main>
+{{- /* Homepage, generated from the hand-made index.html. Recent blog posts are
+       inserted by partials/recent-posts.html; no edits here are needed to publish a post. */ -}}
+{{ define "title" }}Think Harder Press | Independent Publisher, Seattle{{ end }}
+{{ define "main" }}
   <section class="wrap intro" id="press" aria-labelledby="masthead">
     <div>
       <p class="kicker">Independent publishing <span>/</span> Seattle, WA</p>
@@ -40,7 +15,7 @@
 
   <section class="wrap feature" id="book" aria-labelledby="book-title">
     <div class="studio">
-      <div class="volume"><img src="assets/think-harder.jpg" alt="Front cover of Think Harder: You Might Still Be Wrong by Steve Isaacson" width="820" height="1268"></div>
+      <div class="volume"><img src="/assets/think-harder.jpg" alt="Front cover of Think Harder: You Might Still Be Wrong by Steve Isaacson" width="820" height="1268"></div>
     </div>
     <div class="copy">
       <p class="kicker">First edition <span>/</span> 2026</p>
@@ -50,7 +25,7 @@
       <p class="by">By Steve Isaacson</p>
       <p class="blurb">The world is full of disagreements. We argue about race and religion, taxes and gender, politics, and sometimes even pronouns. Yet the arguments rarely stem from the surface issues. Beneath them lie mostly unexamined assumptions about reality, knowledge, and value.</p>
       <p class="blurb">Starting with a squirrel and a philosophical puzzle, Steve Isaacson builds a small philosophical toolbox, then puts it to work on fairness, free speech, God, morality, wealth, and who gets to decide—making the competing perspectives, hidden assumptions, and trade-offs visible so you can decide for yourself.</p>
-      <a class="cta" href="https://thinkharderbook.com/">Visit the book website</a>
+      <a class="cta" href="{{ site.Params.bookUrl }}">Visit the book website</a>
       <dl class="formats">
         <div><dt>Paperback</dt><dd>ISBN 979-8-9829021-0-8</dd></div>
         <div><dt>Hardcover</dt><dd>ISBN 979-8-9829021-1-5</dd></div>
@@ -67,6 +42,8 @@
       <figcaption>— From the Introduction</figcaption>
     </figure>
   </section>
+
+  {{ partial "recent-posts.html" . }}
 
   <section class="wrap contents" id="contents" aria-labelledby="contents-title">
     <div class="section-head">
@@ -124,11 +101,4 @@
       <p class="more">Additional resources and updates: <a href="https://thinkharderbook.com/">thinkharderbook.com</a></p>
     </div>
   </section>
-</main>
-
-<footer class="wrap">
-  <span>© 2026 Think Harder Press</span>
-  <span>Seattle, Washington</span>
-</footer>
-</body>
-</html>
+{{ end }}

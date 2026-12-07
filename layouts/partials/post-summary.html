@@ -1,0 +1,6 @@
+{{- /* One post in a list: date, title, short summary. Used on the homepage and the blog archive. */ -}}
+<li class="post-item">
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Summary | plainify | htmlUnescape | truncate 220 }}</p>
+</li>
