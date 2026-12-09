@@ -2,7 +2,7 @@
 {{ define "title" }}{{ .Title }} — Think Harder Press{{ end }}
 {{ define "main" }}
 <article class="wrap blog-wrap post">
-  <p class="kicker"><a href="/blog/">Think Harder Press <span>/</span> Blog</a></p>
+  <p class="label"><a href="/blog/">Think Harder Press <span>/</span> Blog</a></p>
   <h1>{{ .Title }}</h1>
   <p class="byline">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time>

@@ -1,56 +1,72 @@
-{{- /* Homepage, generated from the hand-made index.html. Recent blog posts are
-       inserted by partials/recent-posts.html; no edits here are needed to publish a post. */ -}}
+{{- /* Homepage. Recent blog posts are inserted by partials/recent-posts.html;
+       no edits here are needed to publish a post.
+       Design note: this site is the publisher's catalogue, deliberately unlike the
+       book's own site (thinkharderbook.com): sans-serif headings, cool white page,
+       dark green header and footer, flat catalogue entry for each title. */ -}}
 {{ define "title" }}Think Harder Press | Independent Publisher, Seattle{{ end }}
 {{ define "main" }}
-  <section class="wrap intro" id="press" aria-labelledby="masthead">
-    <div>
-      <p class="kicker">Independent publishing <span>/</span> Seattle, WA</p>
-      <h1 id="masthead">Think Harder <em>Press</em></h1>
+  <section class="masthead" id="press" aria-labelledby="masthead">
+    <div class="wrap intro">
+      <div class="intro-main">
+        <p class="label">Independent publisher <span>·</span> Seattle, Washington</p>
+        <h1 id="masthead">Think Harder Press</h1>
+        <p class="mission">Books for readers who like to play with ideas.</p>
+      </div>
+      <aside class="press-note">
+        <h2>About the press</h2>
+        <p>Think Harder Press publishes books for readers who like to play with ideas. Our first title is <cite>THINK HARDER: You Might Still Be Wrong</cite> by Steve Isaacson.</p>
+        <p class="no-submissions">We apologize, but we do not accept manuscript submissions at this time.</p>
+      </aside>
     </div>
-    <aside>
-      <h2>About the press</h2>
-      <p>Think Harder Press publishes books for readers who like to play with ideas. Our first title is <cite>THINK HARDER: You Might Still Be Wrong</cite> by Steve Isaacson.</p>
-      <p class="no-submissions">We apologize, but we do not accept manuscript submissions at this time.</p>
-    </aside>
   </section>
 
-  <section class="wrap feature" id="book" aria-labelledby="book-title">
-    <div class="studio">
-      <div class="volume"><img src="/assets/think-harder.jpg" alt="Front cover of Think Harder: You Might Still Be Wrong by Steve Isaacson" width="820" height="1268"></div>
+  <section class="wrap catalogue" id="book" aria-labelledby="book-title">
+    <div class="section-bar">
+      <p class="label">Our list</p>
+      <p class="section-meta">Title no. 1 <span>·</span> First edition, 2026</p>
     </div>
-    <div class="copy">
-      <p class="kicker">First edition <span>/</span> 2026</p>
-      <h2 id="book-title">Think Harder</h2>
-      <p class="subtitle">You Might Still Be Wrong</p>
-      <p class="tagline">How We Make Sense of the World — and Why We See It Differently</p>
-      <p class="by">By Steve Isaacson</p>
-      <p class="blurb">The world is full of disagreements. We argue about race and religion, taxes and gender, politics, and sometimes even pronouns. Yet the arguments rarely stem from the surface issues. Beneath them lie mostly unexamined assumptions about reality, knowledge, and value.</p>
-      <p class="blurb">Starting with a squirrel and a philosophical puzzle, Steve Isaacson builds a small philosophical toolbox, then puts it to work on fairness, free speech, God, morality, wealth, and who gets to decide—making the competing perspectives, hidden assumptions, and trade-offs visible so you can decide for yourself.</p>
-      <a class="cta" href="{{ site.Params.bookUrl }}">Visit the book website</a>
-      <dl class="formats">
+    <article class="entry">
+      <figure class="cover">
+        <img src="/assets/think-harder.jpg" alt="Front cover of Think Harder: You Might Still Be Wrong by Steve Isaacson" width="820" height="1268">
+      </figure>
+      <div class="copy">
+        <h2 id="book-title">Think Harder</h2>
+        <p class="subtitle">You Might Still Be Wrong</p>
+        <p class="tagline">How We Make Sense of the World — and Why We See It Differently</p>
+        <p class="by">By Steve Isaacson</p>
+        <p class="blurb">The world is full of disagreements. We argue about race and religion, taxes and gender, politics, and sometimes even pronouns. Yet the arguments rarely stem from the surface issues. Beneath them lie mostly unexamined assumptions about reality, knowledge, and value.</p>
+        <p class="blurb">Starting with a squirrel and a philosophical puzzle, Steve Isaacson builds a small philosophical toolbox, then puts it to work on fairness, free speech, God, morality, wealth, and who gets to decide—making the competing perspectives, hidden assumptions, and trade-offs visible so you can decide for yourself.</p>
+        <a class="cta" href="{{ site.Params.bookUrl }}">Visit the book website <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="specs">
+        <div><dt>Author</dt><dd>Steve Isaacson</dd></div>
+        <div><dt>Publisher</dt><dd>Think Harder Press</dd></div>
+        <div><dt>Published</dt><dd>2026</dd></div>
         <div><dt>Paperback</dt><dd>ISBN 979-8-9829021-0-8</dd></div>
         <div><dt>Hardcover</dt><dd>ISBN 979-8-9829021-1-5</dd></div>
         <div><dt>EPUB</dt><dd>ISBN 979-8-9829021-2-2</dd></div>
       </dl>
-    </div>
+    </article>
   </section>
 
   <section class="excerpt" aria-label="From the introduction">
-    <figure class="wrap">
+    <div class="wrap excerpt-grid">
+      <p class="label">From the introduction</p>
       <blockquote>
         <p>One reason I like playing with ideas is that every so often I find out I don’t quite believe what I thought I believed. And sometimes a good argument can change my mind.</p>
+        <footer>Steve Isaacson, <cite>Think Harder</cite></footer>
       </blockquote>
-      <figcaption>— From the Introduction</figcaption>
-    </figure>
+    </div>
   </section>
 
   {{ partial "recent-posts.html" . }}
 
   <section class="wrap contents" id="contents" aria-labelledby="contents-title">
-    <div class="section-head">
-      <p class="kicker">Inside the book</p>
-      <h2 id="contents-title">Contents</h2>
+    <div class="section-bar">
+      <p class="label">Inside the book</p>
+      <p class="section-meta">Three parts <span>·</span> 21 chapters</p>
     </div>
+    <h2 class="section-title" id="contents-title">Contents</h2>
     <div class="parts">
       <div class="part">
         <h3><span>Part I</span>The Structure of the World</h3>
@@ -92,18 +108,20 @@
   </section>
 
   <section class="wrap author" id="author" aria-labelledby="author-title">
-    <div class="section-head">
-      <p class="kicker">About the author</p>
-      <h2 id="author-title">Steve Isaacson</h2>
+    <div class="section-bar">
+      <p class="label">Our authors</p>
+    </div>
+    <div class="author-grid">
       <picture class="author-photo">
-        <source type="image/webp" srcset="/assets/steve-isaacson-320.webp 320w, /assets/steve-isaacson-620.webp 620w" sizes="(max-width: 760px) 12rem, 16rem">
+        <source type="image/webp" srcset="/assets/steve-isaacson-320.webp 320w, /assets/steve-isaacson-620.webp 620w" sizes="(max-width: 760px) 9rem, 12rem">
         <img src="/assets/steve-isaacson-320.jpg" alt="Portrait of Steve Isaacson" width="320" height="361" loading="lazy">
       </picture>
-    </div>
-    <div class="author-copy">
-      <p>Steve Isaacson is a retired computer programmer, private pilot, and long-ago philosophy major who still likes to play with ideas.</p>
-      <p>He lives in Seattle, Washington, and writes the occasional essay when he’s not arguing with family and friends about why all of us are probably wrong about something.</p>
-      <p class="more">Additional resources and updates: <a href="https://thinkharderbook.com/">thinkharderbook.com</a></p>
+      <div class="author-copy">
+        <h2 id="author-title">Steve Isaacson</h2>
+        <p>Steve Isaacson is a retired computer programmer, private pilot, and long-ago philosophy major who still likes to play with ideas.</p>
+        <p>He lives in Seattle, Washington, and writes the occasional essay when he’s not arguing with family and friends about why all of us are probably wrong about something.</p>
+        <p class="more">Additional resources and updates: <a href="https://thinkharderbook.com/">thinkharderbook.com</a></p>
+      </div>
     </div>
   </section>
 {{ end }}

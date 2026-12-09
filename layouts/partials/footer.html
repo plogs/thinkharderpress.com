@@ -1,5 +1,14 @@
 {{- /* Overrides Bear Cub's footer (the theme wraps this in <footer>). */ -}}
 <div class="wrap site-footer">
-  <span>{{ site.Copyright }}</span>
-  <span>Seattle, Washington · <a href="/blog/index.xml">RSS</a></span>
+  <div class="footer-brand">
+    <p class="footer-name">Think Harder Press</p>
+    <p>An independent publisher in Seattle, Washington.</p>
+  </div>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="/#book">Our list</a>
+    <a href="/blog/">Blog</a>
+    <a href="/blog/index.xml">RSS</a>
+    <a href="{{ site.Params.bookUrl }}">thinkharderbook.com</a>
+  </nav>
+  <p class="footer-legal">{{ site.Copyright }}</p>
 </div>
