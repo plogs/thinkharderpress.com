@@ -42,6 +42,7 @@ by GitHub Pages.
    ```
 
    It asks before pushing. Answer `y` to push both branches and make the site live.
+   To skip the question and push right away, use `./deploy.sh --yes`.
 
 Each deploy keeps a bundle of the built site in `dist/` (not committed).
 Never edit files in `../thinkharderpress.com` by hand; the next deploy replaces them.
