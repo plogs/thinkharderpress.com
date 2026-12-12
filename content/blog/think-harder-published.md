@@ -1,17 +1,17 @@
 ---
 title: "Think Harder Is Published"
-date: 2026-12-12T08:00:00-08:00
+date: 2026-12-11T20:45:00-08:00
 draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
-summary: "Our first title, Think Harder: You Might Still Be Wrong by Steve Isaacson, is published today in paperback and as a Kindle ebook. Hardcover and audiobook editions are forthcoming."
+summary: "Our first title, Think Harder: You Might Still Be Wrong by Steve Isaacson, is now available on Amazon in paperback and as a Kindle ebook. Hardcover and audiobook editions are forthcoming."
 ---
 
 Think Harder Press is pleased to announce the publication of our first title,
 *Think Harder: You Might Still Be Wrong — How We Make Sense of the World, and Why
 We See It Differently* by Steve Isaacson.
 
-The book is available today on Amazon:
+The book is now available on Amazon:
 
 - **[Paperback](https://www.amazon.com/dp/B0HTWH3RBX)**: 250 pages, 5.5 × 8.5 inches, ISBN 979-8-9829021-0-8
 - **[Kindle ebook](https://www.amazon.com/dp/B0HTX6RKSM)**: ISBN 979-8-9829021-2-2
