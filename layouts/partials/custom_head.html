@@ -7,5 +7,22 @@
 {{ with site.GetPage "/blog" }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="Think Harder Press blog">{{ end }}{{ end }}
 {{- end }}
 {{- if .IsHome }}
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Think Harder Press", "url": "https://thinkharderpress.com/", "logo": "https://thinkharderpress.com/assets/plnkxstone-sm.png", "description": "An independent publisher in Seattle, Washington.", "address": {"@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US"}, "owns": {"@type": "Book", "name": "Think Harder: You Might Still Be Wrong", "author": {"@type": "Person", "name": "Steve Isaacson"}, "url": "https://thinkharderbook.com/", "image": "https://thinkharderpress.com/assets/think-harder.jpg", "isbn": "9798982902108", "inLanguage": "en", "copyrightYear": 2026}}</script>
+{{- /* Search-engine data: the press, and the book with each of its editions. */}}
+{{- $p := site.Params }}
+{{- $editions := slice
+  (dict "@type" "Book" "bookFormat" "https://schema.org/Paperback" "isbn" "9798982902108" "numberOfPages" 250 "datePublished" "2026-12-12" "url" $p.paperbackUrl)
+  (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "isbn" "9798982902122" "name" "Think Harder: You Might Still Be Wrong (Kindle ebook)" "datePublished" "2026-12-12" "url" $p.ebookUrl)
+  (dict "@type" "Book" "bookFormat" "https://schema.org/Hardcover" "isbn" "9798982902115")
+}}
+{{- $book := dict "@type" "Book" "name" "Think Harder: You Might Still Be Wrong"
+  "author" (dict "@type" "Person" "name" "Steve Isaacson")
+  "publisher" (dict "@type" "Organization" "name" "Think Harder Press")
+  "url" $p.bookUrl "image" ("assets/think-harder.jpg" | absURL) "inLanguage" "en"
+  "datePublished" "2026-12-12" "copyrightYear" 2026 "workExample" $editions }}
+{{- $org := dict "@context" "https://schema.org" "@type" "Organization" "name" "Think Harder Press"
+  "url" site.BaseURL "logo" ("assets/plnkxstone-sm.png" | absURL)
+  "description" "An independent publisher in Seattle, Washington."
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Seattle" "addressRegion" "WA" "addressCountry" "US")
+  "owns" $book }}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
 {{- end }}

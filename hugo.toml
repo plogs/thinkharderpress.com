@@ -21,7 +21,7 @@ disableKinds = ["taxonomy", "term"]
   unsafe = true # allow raw HTML inside Markdown posts
 
 [params]
-  description = "Think Harder Press is an independent publisher in Seattle, Washington. Our first title is THINK HARDER: You Might Still Be Wrong by Steve Isaacson."
+  description = "Think Harder Press is an independent publisher in Seattle, Washington. Our first title, THINK HARDER: You Might Still Be Wrong by Steve Isaacson, is available on Amazon in paperback and as a Kindle ebook."
   # Bear Cub loads assets/<themeStyle>.css; assets/site.css in this project
   # replaces the theme's stylesheet, so the theme can be updated freely.
   themeStyle = "site"
@@ -32,6 +32,11 @@ disableKinds = ["taxonomy", "term"]
 
   # The book's own website, linked from the homepage.
   bookUrl = "https://thinkharderbook.com/"
+
+  # Amazon product pages (same as on thinkharderbook.com). Used on the homepage
+  # and in the search-engine data in partials/custom_head.html.
+  paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
+  ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
 
   [params.author]
     name = "Steve Isaacson"
