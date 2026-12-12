@@ -33,6 +33,9 @@ disableKinds = ["taxonomy", "term"]
   # The book's own website, linked from the homepage.
   bookUrl = "https://thinkharderbook.com/"
 
+  # Shown in the About-the-press box, the footer and the search-engine data.
+  contactEmail = "info@thinkharderpress.com"
+
   # Amazon product pages (same as on thinkharderbook.com). Used on the homepage
   # and in the search-engine data in partials/custom_head.html.
   paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
@@ -41,7 +44,7 @@ disableKinds = ["taxonomy", "term"]
   [params.author]
     name = "Steve Isaacson"
     # Set an address here to add a "Reply by email" link under each post.
-    email = ""
+    email = "info@thinkharderpress.com"
 
 # Fills the author meta tag on every page.
 [cascade]

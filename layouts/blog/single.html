@@ -13,7 +13,7 @@
   </div>
   <div class="post-footer">
     {{ with site.Params.author.email }}
-    <a class="text-link" href='mailto:{{ . }}?subject={{ printf "Re: %s" $.Title | urlquery }}'>Reply by email <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href='mailto:{{ . }}?subject={{ printf "Re: %s" $.Title }}'>Reply by email <span aria-hidden="true">↗</span></a>
     {{ end }}
     <a class="text-link" href="/blog/">All posts <span aria-hidden="true">→</span></a>
   </div>

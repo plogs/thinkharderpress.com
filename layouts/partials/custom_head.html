@@ -21,7 +21,7 @@
   "datePublished" "2026-12-12" "copyrightYear" 2026 "workExample" $editions }}
 {{- $org := dict "@context" "https://schema.org" "@type" "Organization" "name" "Think Harder Press"
   "url" site.BaseURL "logo" ("assets/plnkxstone-sm.png" | absURL)
-  "description" "An independent publisher in Seattle, Washington."
+  "description" "An independent publisher in Seattle, Washington." "email" site.Params.contactEmail
   "address" (dict "@type" "PostalAddress" "addressLocality" "Seattle" "addressRegion" "WA" "addressCountry" "US")
   "owns" $book }}
 <script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
