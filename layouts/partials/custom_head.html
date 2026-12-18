@@ -11,14 +11,14 @@
 {{- $p := site.Params }}
 {{- $editions := slice
   (dict "@type" "Book" "bookFormat" "https://schema.org/Paperback" "isbn" "9798982902108" "numberOfPages" 250 "datePublished" "2026-12-12" "url" $p.paperbackUrl)
-  (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "name" "Think Harder: You Might Still Be Wrong (Kindle ebook)" "datePublished" "2026-12-12" "url" $p.ebookUrl)
+  (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "name" "Think Harder: You Might Still Be Wrong (Kindle ebook)" "datePublished" "2026-12-04" "url" $p.ebookUrl)
   (dict "@type" "Book" "bookFormat" "https://schema.org/Hardcover" "isbn" "9798982902115")
 }}
 {{- $book := dict "@type" "Book" "name" "Think Harder: You Might Still Be Wrong"
   "author" (dict "@type" "Person" "name" "Steve Isaacson")
   "publisher" (dict "@type" "Organization" "name" "Think Harder Press")
   "url" $p.bookUrl "image" ("assets/think-harder.jpg" | absURL) "inLanguage" "en"
-  "datePublished" "2026-12-12" "copyrightYear" 2026 "workExample" $editions }}
+  "datePublished" "2026-12-04" "copyrightYear" 2026 "workExample" $editions }}
 {{- $org := dict "@context" "https://schema.org" "@type" "Organization" "name" "Think Harder Press"
   "url" site.BaseURL "logo" ("assets/plnkxstone-sm.png" | absURL)
   "description" "An independent publisher in Seattle, Washington." "email" site.Params.contactEmail
