@@ -11,7 +11,7 @@
 {{- $p := site.Params }}
 {{- $editions := slice
   (dict "@type" "Book" "bookFormat" "https://schema.org/Paperback" "isbn" "9798982902108" "numberOfPages" 250 "datePublished" "2026-12-12" "url" $p.paperbackUrl)
-  (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "isbn" "9798982902122" "name" "Think Harder: You Might Still Be Wrong (Kindle ebook)" "datePublished" "2026-12-12" "url" $p.ebookUrl)
+  (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "name" "Think Harder: You Might Still Be Wrong (Kindle ebook)" "datePublished" "2026-12-12" "url" $p.ebookUrl)
   (dict "@type" "Book" "bookFormat" "https://schema.org/Hardcover" "isbn" "9798982902115")
 }}
 {{- $book := dict "@type" "Book" "name" "Think Harder: You Might Still Be Wrong"

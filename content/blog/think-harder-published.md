@@ -14,7 +14,7 @@ We See It Differently* by Steve Isaacson.
 The book is now available on Amazon:
 
 - **[Paperback](https://www.amazon.com/dp/B0HTWH3RBX)**: 250 pages, 5.5 × 8.5 inches, ISBN 979-8-9829021-0-8
-- **[Kindle ebook](https://www.amazon.com/dp/B0HTX6RKSM)**: ISBN 979-8-9829021-2-2
+- **[Kindle ebook](https://www.amazon.com/dp/B0HTX6RKSM)**
 
 A hardcover edition (ISBN 979-8-9829021-1-5) and an audiobook are forthcoming.
 We will announce them here when they are released.
