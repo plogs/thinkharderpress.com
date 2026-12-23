@@ -39,6 +39,7 @@ disableKinds = ["taxonomy", "term"]
   # Amazon product pages (same as on thinkharderbook.com). Used on the homepage
   # and in the search-engine data in partials/custom_head.html.
   paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
+  hardcoverUrl = "https://www.amazon.com/dp/B0HX7397PQ"
   ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
 
   [params.author]
